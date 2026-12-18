@@ -51,7 +51,7 @@ const AiInvoiceModal = ({ open, onClose, onGenerate, initialText = "" }) => {
   }
 
   return (
-    <div className={aiInvoiceModalStyles.overlay}>
+    <div className={`${aiInvoiceModalStyles.overlay} !mt-0`}>
       <div
         className={aiInvoiceModalStyles.backdrop}
         onClick={() => onClose && onClose()}
